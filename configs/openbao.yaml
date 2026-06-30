@@ -1,0 +1,8 @@
+openbao:
+  repository: openbao/openbao
+  clone_url: https://github.com/openbao/openbao.git
+  tag: v2.5.4
+  source_dir: source_code/openbao
+  documents_dir: documents/software_project/openbao
+  manifest_path: source_code/openbao_manifest.json
+  license: MPL-2.0

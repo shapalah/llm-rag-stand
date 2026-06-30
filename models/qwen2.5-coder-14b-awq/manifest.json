@@ -1,0 +1,14 @@
+{
+  "repo_id": "Qwen/Qwen2.5-Coder-14B-Instruct-AWQ",
+  "requested_revision": "main",
+  "resolved_revision": "eb3172f06a6d6b3a15f08947b0668d782e4d2d2c",
+  "local_path": "models/qwen2.5-coder-14b-awq",
+  "downloaded_at": "2026-06-30T15:42:58.871472+00:00",
+  "quantization": "AWQ",
+  "files_count": 30,
+  "total_size_bytes": 9991788166,
+  "license": "apache-2.0",
+  "status": "success",
+  "started_at": "2026-06-30T15:39:03.243538+00:00",
+  "error": null
+}

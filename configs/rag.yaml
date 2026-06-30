@@ -1,0 +1,60 @@
+rag:
+  enabled: true
+  mode: with_rag
+  context_cache: data/retrieval/retrieved_contexts_with_rag.jsonl
+  context_cache_copy: results/combined/retrieved_contexts_with_rag.jsonl
+  max_context_chars: 12000
+  final_top_k: 8
+  rerank: true
+
+embedding_model:
+  display_name: Qwen3-Embedding-0.6B
+  repo_id: Qwen/Qwen3-Embedding-0.6B
+  local_path: models/qwen3-embedding-0.6b
+  requested_revision: main
+  batch_size: 8
+  max_length: 8192
+  device: cuda:0
+  query_instruction: "Найди релевантные фрагменты нормативных документов ФСТЭК России и ГОСТ для ответа на вопрос."
+
+reranker_model:
+  display_name: Qwen3-Reranker-0.6B
+  repo_id: Qwen/Qwen3-Reranker-0.6B
+  local_path: models/qwen3-reranker-0.6b
+  requested_revision: main
+  batch_size: 4
+  max_length: 4096
+  device: cuda:0
+
+collections:
+  fstec_normative_v1:
+    display_name: FSTEC normative documents
+    root: documents/fstec
+    include_extensions: [.pdf, .odt, .txt, .md]
+    exclude_names: [.gitkeep, README.md, MISSING_RAG_DOCUMENTS.md, download_manifest.json, manifest.json]
+    chunk_max_chars: 1800
+    chunk_overlap_chars: 250
+    initial_top_k: 24
+    retrieval_enabled: true
+
+  openbao_documentation_v1:
+    display_name: OpenBao documentation
+    root: documents/software_project/openbao
+    include_extensions: [.md, .txt, .rst, .json, .yaml, .yml, .hcl, .tf, .html]
+    exclude_names: [.gitkeep, manifest.json]
+    chunk_max_chars: 2200
+    chunk_overlap_chars: 250
+    initial_top_k: 6
+    retrieval_enabled: false
+
+  openbao_source_code_v1:
+    display_name: OpenBao source code
+    root: source_code/openbao
+    include_extensions: [.go, .md, .txt, .sh, .hcl, .tf, .json, .yaml, .yml, .proto, .sql, .js, .ts, .py]
+    exclude_dirs: [.git, bin, dist, node_modules, vendor]
+    exclude_names: [.gitkeep]
+    chunk_max_chars: 2400
+    chunk_overlap_chars: 250
+    initial_top_k: 4
+    retrieval_enabled: false
+    max_files: 3000

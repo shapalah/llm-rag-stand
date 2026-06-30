@@ -1,0 +1,20 @@
+models:
+  qwen3_14b:
+    display_name: Qwen3-14B-AWQ
+    repo_id: Qwen/Qwen3-14B-AWQ
+    local_path: models/qwen3-14b-awq
+    served_model_name: Qwen3-14B-AWQ
+    gpu: "0"
+    enable_thinking: false
+    result_dir: results/qwen3-14b
+    vllm_log: logs/vllm/qwen3-14b.log
+
+  qwen25_coder_14b:
+    display_name: Qwen2.5-Coder-14B-Instruct-AWQ
+    repo_id: Qwen/Qwen2.5-Coder-14B-Instruct-AWQ
+    local_path: models/qwen2.5-coder-14b-awq
+    served_model_name: Qwen2.5-Coder-14B-Instruct-AWQ
+    gpu: "0"
+    enable_thinking: null
+    result_dir: results/qwen2.5-coder-14b
+    vllm_log: logs/vllm/qwen2.5-coder-14b.log

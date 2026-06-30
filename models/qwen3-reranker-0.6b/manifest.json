@@ -1,0 +1,11 @@
+{
+  "role": "reranker",
+  "repo_id": "Qwen/Qwen3-Reranker-0.6B",
+  "requested_revision": "main",
+  "resolved_revision": "e61197ed45024b0ed8a2d74b80b4d909f1255473",
+  "local_path": "models/qwen3-reranker-0.6b",
+  "downloaded_at": "2026-06-30T17:32:54.665418+00:00",
+  "files_count": 30,
+  "total_size_bytes": 1207489994,
+  "status": "success"
+}

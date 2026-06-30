@@ -1,0 +1,11 @@
+{
+  "role": "embedding",
+  "repo_id": "Qwen/Qwen3-Embedding-0.6B",
+  "requested_revision": "main",
+  "resolved_revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+  "local_path": "models/qwen3-embedding-0.6b",
+  "downloaded_at": "2026-06-30T17:32:27.481436+00:00",
+  "files_count": 26,
+  "total_size_bytes": 1207490489,
+  "status": "success"
+}

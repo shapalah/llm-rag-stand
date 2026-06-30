@@ -1,0 +1,14 @@
+{
+  "repo_id": "Qwen/Qwen3-14B-AWQ",
+  "requested_revision": "main",
+  "resolved_revision": "31c69efc29464b6bb0aee1398b5a7b50a99340c3",
+  "local_path": "models/qwen3-14b-awq",
+  "downloaded_at": "2026-06-30T15:39:03.243080+00:00",
+  "quantization": "AWQ",
+  "files_count": 28,
+  "total_size_bytes": 9992686575,
+  "license": "apache-2.0",
+  "status": "success",
+  "started_at": "2026-06-30T15:35:16.473072+00:00",
+  "error": null
+}

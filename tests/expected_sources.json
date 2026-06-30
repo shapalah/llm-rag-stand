@@ -1,0 +1,12 @@
+[
+  {"question_id": 1, "expected_document_ids": ["pp_rf_608"]},
+  {"question_id": 2, "expected_document_ids": ["fstec_order_55", "fstec_order_240"]},
+  {"question_id": 3, "expected_document_ids": ["fstec_order_76"]},
+  {"question_id": 4, "expected_document_ids": ["fstec_order_76", "fstec_order_240"]},
+  {"question_id": 5, "expected_document_ids": ["fstec_order_240", "gost_r_56939_2024"]},
+  {"question_id": 6, "expected_document_ids": ["gost_r_56939_2024"]},
+  {"question_id": 7, "expected_document_ids": ["fstec_methodology_vulnerabilities_ndv_2026"]},
+  {"question_id": 8, "expected_document_ids": ["fstec_methodology_vulnerabilities_ndv_2026"]},
+  {"question_id": 9, "expected_document_ids": ["fstec_order_240", "fstec_methodology_vulnerabilities_ndv_2026"]},
+  {"question_id": 10, "expected_document_ids": ["fstec_methodology_vulnerabilities_ndv_2026"]}
+]

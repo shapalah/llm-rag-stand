@@ -1,0 +1,93 @@
+# Local environment.
+.env
+.venv/
+venv/
+ENV/
+
+# Python cache.
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# System files.
+.DS_Store
+Thumbs.db
+
+# Temporary files.
+*.tmp
+*.bak
+*.swp
+*.log
+
+# Model snapshots are downloaded locally and must not be committed.
+models/*
+!models/.gitkeep
+!models/qwen3-14b-awq/
+models/qwen3-14b-awq/*
+!models/qwen3-14b-awq/.gitkeep
+!models/qwen3-14b-awq/manifest.json
+!models/qwen2.5-coder-14b-awq/
+models/qwen2.5-coder-14b-awq/*
+!models/qwen2.5-coder-14b-awq/.gitkeep
+!models/qwen2.5-coder-14b-awq/manifest.json
+!models/qwen3-embedding-0.6b/
+models/qwen3-embedding-0.6b/*
+!models/qwen3-embedding-0.6b/.gitkeep
+!models/qwen3-embedding-0.6b/manifest.json
+!models/qwen3-reranker-0.6b/
+models/qwen3-reranker-0.6b/*
+!models/qwen3-reranker-0.6b/.gitkeep
+!models/qwen3-reranker-0.6b/manifest.json
+
+# Downloaded corpora and upstream source trees.
+documents/fstec/*
+!documents/fstec/.gitkeep
+documents/software_project/openbao/*
+!documents/software_project/openbao/
+!documents/software_project/openbao/.gitkeep
+!source_code/openbao/
+source_code/openbao/**
+!source_code/openbao/.gitkeep
+!source_code/openbao_manifest.json
+
+# Generated RAG indexes and local vector database state.
+data/
+
+# Runtime logs.
+logs/*
+!logs/.gitkeep
+!logs/downloads/
+logs/downloads/*
+!logs/downloads/.gitkeep
+!logs/environment/
+logs/environment/*
+!logs/environment/.gitkeep
+!logs/qdrant/
+logs/qdrant/*
+!logs/qdrant/.gitkeep
+!logs/rag/
+logs/rag/*
+!logs/rag/.gitkeep
+!logs/vllm/
+logs/vllm/*
+!logs/vllm/.gitkeep
+
+# Generated experiment outputs.
+results/*
+!results/.gitkeep
+!results/qwen3-14b/
+results/qwen3-14b/*
+!results/qwen3-14b/.gitkeep
+!results/qwen2.5-coder-14b/
+results/qwen2.5-coder-14b/*
+!results/qwen2.5-coder-14b/.gitkeep
+!results/combined/
+results/combined/*
+!results/combined/.gitkeep
+
+# Backups and failure dumps.
+backups/
+FAILED_*REPORT.md

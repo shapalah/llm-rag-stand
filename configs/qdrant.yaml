@@ -1,0 +1,9 @@
+qdrant:
+  host: 127.0.0.1
+  port: 6333
+  grpc_port: 6334
+  docker_image: qdrant/qdrant:v1.12.5
+  storage_path: data/qdrant_storage
+  prefer_grpc: false
+  timeout_seconds: 60
+  recreate_collections_by_default: false
